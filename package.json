@@ -14,9 +14,8 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-
   "homepage": "https://github.com/cassioss/practice-e2e-testing-cypress#readme",
   "devDependencies": {
-    "cypress": "4.5.0"
+    "cypress": "^16.5.0"
   }
 }
